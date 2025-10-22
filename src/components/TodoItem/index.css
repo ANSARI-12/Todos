@@ -1,0 +1,51 @@
+/* .todos-item-con {
+  display: flex;
+  justify-content: space-between; 
+  padding: 10px;
+  border-bottom: 1px solid #ccc;
+  list-style-type: none;
+}
+
+.todos-item-title {
+  margin: 0;
+  font-size: 16px;
+}
+
+.todos-item-del-btn {
+  background-color: #ff4d4d;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+}  */
+.todos-item-con {
+  list-style: none;
+  padding: 0;
+  margin: 10px;
+  display: flex;
+  flex-direction: column;
+}
+
+.todos-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  border-bottom: 1px solid #ccc;
+  list-style-type: none;
+}
+
+.todos-item-title {
+  margin: 0;
+  font-size: 16px;
+}
+
+.todos-item-del-btn {
+  background-color: #ff4d4d;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+}
